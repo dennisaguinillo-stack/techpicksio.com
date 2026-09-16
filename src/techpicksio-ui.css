@@ -335,11 +335,13 @@ h2[id], h3[id] { scroll-margin-top: 6.5rem; }
 }
 .tpi-header__brand { margin-right: auto; }
 .tpi-wordmark {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.5rem;
   font-size: 1.375rem; font-weight: 800; letter-spacing: -0.03em;
   color: rgb(var(--ink)); line-height: 1.1;
   text-decoration: none; white-space: nowrap;
 }
 .tpi-wordmark span { color: rgb(var(--accent-fg)); }
+.tpi-logo-mark { width: 1.75rem; height: 1.75rem; flex-shrink: 0; }
 .tpi-tagline {
   display: none; font-size: 0.75rem; color: rgb(var(--muted));
   margin-top: 0.125rem; letter-spacing: 0.01em;
@@ -976,10 +978,13 @@ a.inline-block.mt-2,
 .tpi-footer__cols { display: grid; gap: 2rem; grid-template-columns: 1fr; }
 @media (min-width: 768px) { .tpi-footer__cols { grid-template-columns: 2fr 1fr 1fr; } }
 .tpi-footer__mark {
+  display: flex; align-items: center; gap: 0.625rem;
   color: #fff; font-size: 1.5rem; font-weight: 800;
   letter-spacing: -0.03em; margin-bottom: 0.75rem;
+  --accent-fg: var(--footer-accent); --surface: var(--footer-bg);
 }
 .tpi-footer__mark span { color: rgb(var(--footer-accent)); }
+.tpi-footer__mark .tpi-logo-mark { width: 2rem; height: 2rem; }
 .tpi-footer__head { color: #fff; font-weight: 700; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.875rem; }
 .tpi-footer__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.625rem; }
 .tpi-footer__legal { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid rgb(255 255 255 / 0.1); font-size: 0.75rem; line-height: 1.7; color: #7c8a9c; }

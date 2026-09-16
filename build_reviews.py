@@ -395,6 +395,10 @@ def render_page(product, copy, tpl, defaults):
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0e131b" media="(prefers-color-scheme: dark)">
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="alternate icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+    <link rel="alternate icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
     <link rel="canonical" href="{url}">
     <meta property="og:type" content="article">
     <meta property="og:title" content="{attr(copy["meta_title"])}">
