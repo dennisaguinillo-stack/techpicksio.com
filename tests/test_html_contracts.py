@@ -311,3 +311,15 @@ def test_sitemap_covers_every_page():
     locs = set(re.findall(r"<loc>(.*?)</loc>", sitemap))
     missing = [f for f in PAGES if canonical_url_for(f) not in locs]
     assert not missing, f"pages missing from sitemap.xml: {missing}"
+
+
+@pytest.mark.parametrize("filename", PAGES)
+def test_no_unverified_spec_placeholders(filename):
+    """[VERIFY] marks a spec that has not been confirmed against the
+    manufacturer's published figure. It must never reach the live site."""
+    with open(os.path.join(ROOT, filename), encoding="utf-8") as fh:
+        raw = fh.read()
+    assert "[VERIFY]" not in raw, (
+        f"{filename}: contains {raw.count('[VERIFY]')} unconfirmed spec placeholder(s). "
+        f"Replace each [VERIFY] with the published figure (or 'Not published') before merging."
+    )
