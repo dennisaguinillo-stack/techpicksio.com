@@ -1,4 +1,43 @@
+# techpicksio.com — all crawlers welcome, including AI search and answer engines.
+# Named groups below make the intent explicit; a named group replaces "*" for
+# that bot, so each one repeats the Allow rule.
+
 User-agent: *
+Allow: /
+
+# OpenAI (ChatGPT search, training)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google Gemini / AI Overviews grounding (Googlebot itself is covered by "*")
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Microsoft Copilot runs on Bingbot (covered by "*"); Apple Intelligence
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://www.techpicksio.com/sitemap.xml
